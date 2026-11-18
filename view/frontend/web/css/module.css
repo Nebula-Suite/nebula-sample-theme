@@ -87,7 +87,8 @@
 
 /* Page container: one 90rem shell with a fluid gutter, so header, content, banners and footer share a left edge. */
 :root[data-nft-skin="sample"] {
-    --construction-gutter: clamp(1.25rem, 4vw, 4rem);
+    --page-gutter: clamp(1.25rem, 4vw, 4rem);
+    --construction-gutter: var(--page-gutter);
 }
 
 :root[data-nft-skin="sample"] .container {
