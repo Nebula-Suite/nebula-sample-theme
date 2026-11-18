@@ -6,7 +6,7 @@ The Hollin Yard Supply skin for the Nebula NFT storefront on Nebula Free. A Mage
 
 * `view/frontend/skins/sample.json`, registered in `etc/di.xml` under the `skins` argument of the NFT skin registry. Skin key `sample`.
 * Tokens for light and dark (spruce primary, amber secondary, safety yellow tertiary for chips), fonts, Free variant picks and layout flags.
-* `view/frontend/web/css/module.css`, holding only the `@font-face` block written by `bin/magento nebula:nft:skin-fonts:download sample`.
+* `view/frontend/web/css/module.css`, holding the `@font-face` block written by `bin/magento nebula:nft:skin-fonts:download sample` and the grid for the home "Shop by trade need" tiles.
 * Self hosted Public Sans (400, 600) and Archivo (700) from Fontsource, with their OFL licences.
 
 ## Activation
