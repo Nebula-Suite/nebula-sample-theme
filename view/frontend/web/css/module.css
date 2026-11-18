@@ -78,6 +78,13 @@
     margin: 0 1rem 0 0;
 }
 
+:root[data-nft-skin="sample"] .nebula-row .nebula-heading:where(h2) {
+    font-size: var(--section-title-size);
+    line-height: var(--section-title-line-height);
+    letter-spacing: var(--section-title-letter-spacing);
+    text-transform: var(--section-title-transform);
+}
+
 /* Page container: one 90rem shell with a fluid gutter, so header, content, banners and footer share a left edge. */
 :root[data-nft-skin="sample"] {
     --construction-gutter: clamp(1.25rem, 4vw, 4rem);
@@ -474,6 +481,17 @@
     align-items: flex-start;
     gap: 0.75rem;
     inline-size: 100%;
+}
+
+:root[data-nft-skin="sample"] .construction-benefits .nebula-text-icon {
+    flex-shrink: 0;
+    margin-block-start: 0.25rem;
+    color: var(--color-accent);
+}
+
+:root[data-nft-skin="sample"] .construction-benefits .nebula-text-icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
 }
 
 :root[data-nft-skin="sample"] .construction-benefits p {
@@ -1159,13 +1177,7 @@
 
 @media (min-width: 48rem) {
     :root[data-nft-skin="sample"] .nebula-category-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-}
-
-@media (min-width: 64rem) {
-    :root[data-nft-skin="sample"] .nebula-category-grid {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
 
@@ -1181,7 +1193,7 @@
 :root[data-nft-skin="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-media {
     grid-column: 1 / -1;
     display: block;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
 }
 
