@@ -295,9 +295,18 @@
     max-width: calc(90rem - 2 * var(--construction-gutter));
 }
 
-/* The surfaces stay light under .dark, so the accent keeps its light-page half for focus rings and links. */
+/* The surfaces stay light under .dark, so every text colour the frontend flips to a light half keeps its light-page half. */
 :root[data-nft-skin="sample"] {
     --color-accent: oklch(from var(--color-primary) min(l, 0.45) c h);
+    --color-error: #d40000;
+    --shadow-color: #0000001a;
+    --stock-line-color: oklch(from var(--color-success) min(l, 0.5) c h);
+    --bundle-ok: #15803d;
+    --bundle-warn: #8a5a00;
+}
+
+:root[data-nft-skin="sample"] .c-stock-note {
+    color: oklch(from var(--color-warning, #f09e2e) min(l, 0.55) c h);
 }
 
 /* Site chrome: ink announcement bar and footer, orange newsletter band. */
