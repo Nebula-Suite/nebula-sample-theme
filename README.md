@@ -5,9 +5,9 @@ The Hollin Yard Supply skin for the Nebula NFT storefront on Nebula Free. A Mage
 ## What it holds
 
 * `view/frontend/skins/sample.json`, registered in `etc/di.xml` under the `skins` argument of the NFT skin registry. Skin key `sample`.
-* Tokens for light and dark (spruce primary, amber secondary, safety yellow tertiary for chips), fonts, Free variant picks and layout flags.
-* `view/frontend/web/css/module.css`, holding the `@font-face` block written by `bin/magento nebula:nft:skin-fonts:download sample` and the grid for the home "Shop by trade need" tiles.
-* Self hosted Public Sans (400, 600) and Archivo (700) from Fontsource, with their OFL licences.
+* The construction look: orange primary, ink secondary, warm beige surfaces, condensed headings. Tokens, fonts, Free variant picks and layout flags. The skin is light only; the surfaces stay light under the dark class.
+* `view/frontend/web/css/module.css`, the construction skin rules scoped to `data-nft-skin="sample"`: header, department tiles, product cards, PDP, footer and the home sections.
+* Self hosted IBM Plex Sans, IBM Plex Mono and Barlow Condensed (700), with their OFL licences.
 
 ## Activation
 
@@ -17,14 +17,14 @@ The manifest is flagged `"default": true` with `"order": 5`, below the shipped d
 
 | Slot | Pick |
 | --- | --- |
-| header | compact |
+| header | classic |
 | menu | inline |
 | footer | columns |
 | card | framed |
 | gallery | thumbs-below |
 | pdp-details | tabs |
 
-Flags: `header-position: sticky`, `subcats: chips`, `category-card: row`, `footer-columns-layout: inline`.
+Flags: `subcats: chips`, `product-media: packshot`, `category-card: row`, `footer-columns-layout: inline`.
 
 A Pro variant key would not fail; it falls back to the registry default on Free, so the skin names none.
 
