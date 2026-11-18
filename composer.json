@@ -1,0 +1,21 @@
+{
+    "name": "nebula/sample-theme",
+    "description": "Hollin Yard Supply skin for the Nebula NFT storefront (Free): tokens, fonts, Free variant picks and flags.",
+    "type": "magento2-module",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Siteation",
+            "homepage": "https://siteation.dev"
+        }
+    ],
+    "require": {
+        "php": "~8.3.0||~8.4.0",
+        "nebula/magento2-nft-core": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ]
+    }
+}

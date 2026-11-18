@@ -1,0 +1,81 @@
+{
+    "key": "sample",
+    "label": "Hollin Yard Supply (spruce and amber, Free variants only)",
+    "default": true,
+    "order": 5,
+    "tokens": {
+        "--color-primary": "light-dark(#1f4d3a, #8fd4b0)",
+        "--color-on-primary": "light-dark(#ffffff, #0d1f17)",
+        "--color-secondary": "light-dark(#9a4a07, #f2b451)",
+        "--color-on-secondary": "light-dark(#ffffff, #1c1408)",
+        "--color-tertiary": "light-dark(#f4c542, #5c4a12)",
+        "--color-on-tertiary": "light-dark(#1c1a14, #fff6d6)",
+        "--color-bg": "light-dark(#f4f2ec, #101512)",
+        "--color-fg": "light-dark(#1c211e, #eef1ec)",
+        "--color-muted": "light-dark(#525a54, #b3bcb5)",
+        "--color-surface": "light-dark(#ffffff, #18201b)",
+        "--color-border": "light-dark(#857f6e, #66786d)",
+        "--color-success": "light-dark(#1f6b3a, #6fcf8f)",
+        "--radius-control": "0.25rem",
+        "--radius-surface": "0.375rem",
+        "--shadow-card": "none",
+        "--selection-bg": "#f4c542",
+        "--selection-fg": "#1c1a14",
+        "--card-framed-radius": "0.375rem",
+        "--card-framed-padding": "0.875rem",
+        "--card-btn-bg": "var(--color-primary)",
+        "--card-btn-color": "var(--color-on-primary)",
+        "--card-btn-stroke": "var(--color-primary)",
+        "--card-btn-hover-bg": "var(--color-fg)",
+        "--card-btn-hover-color": "var(--color-bg)",
+        "--card-btn-hover-stroke": "var(--color-fg)",
+        "--card-chip-bg": "var(--color-tertiary)",
+        "--card-chip-color": "var(--color-on-tertiary)",
+        "--card-chip-border": "transparent",
+        "--card-chip-radius": "0.25rem",
+        "--eyebrow-size": "0.75rem",
+        "--eyebrow-transform": "uppercase",
+        "--eyebrow-letter-spacing": "0.12em",
+        "--banner-title-weight": "700",
+        "--banner-title-letter-spacing": "-0.01em",
+        "--banner-title-line-height": "1.05",
+        "--page-title-line-height": "1.1",
+        "--section-title-line-height": "1.1",
+        "--topbar-bg": "light-dark(#1f4d3a, #0b100d)",
+        "--topbar-fg": "#ffffff",
+        "--topbar-border": "none",
+        "--topbar-link-color": "#f4c542",
+        "--footer-columns-gap": "2.5rem"
+    },
+    "fonts": {
+        "body": {
+            "family": "Public Sans",
+            "fallbacks": ["ui-sans-serif", "system-ui", "sans-serif"],
+            "provider": "fontsource",
+            "weights": [400, 600],
+            "preload": ["Nebula_SampleTheme::fonts/public-sans-latin-400-normal.woff2"]
+        },
+        "heading": {
+            "family": "Archivo",
+            "fallbacks": ["Arial", "sans-serif"],
+            "provider": "fontsource",
+            "weights": [700],
+            "preload": ["Nebula_SampleTheme::fonts/archivo-latin-700-normal.woff2"]
+        }
+    },
+    "variants": {
+        "header": "compact",
+        "menu": "inline",
+        "footer": "columns",
+        "card": "framed",
+        "gallery": "thumbs-below",
+        "pdp-details": "tabs"
+    },
+    "flags": {
+        "header-position": "sticky",
+        "subcats": "chips",
+        "category-card": "row",
+        "footer-columns-layout": "inline"
+    },
+    "preview": ""
+}
