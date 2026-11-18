@@ -100,6 +100,11 @@
     padding-inline: var(--construction-gutter);
 }
 
+/* The widget template pads its own section with the page gutter, but the home row around the slider already carries it. */
+:root[data-nft-skin="sample"] .nebula-product-slider .container {
+    padding-inline: 0;
+}
+
 /* Listing grid: two columns on small screens, three beside the sidebar, four from 80rem. */
 :root[data-nft-skin="sample"] .page-layout-2columns-left ol.auto-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
