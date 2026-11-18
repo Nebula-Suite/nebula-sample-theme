@@ -644,52 +644,16 @@
     line-height: 1.25rem;
 }
 
-/* PDP eyebrow: department link and unit badge in mono, tinted by the department tokens
- * (one default here; per-department values come from the category). */
+/* PDP panels take the department tokens: one default here, the category accent when it has one. */
 :root[data-nft-skin="sample"] {
     --construction-dept-surface: #efe0d0;
-    --construction-dept-ink: #45382c;
     --construction-dept-accent: #8b4b26;
-    --construction-dept-text: color-mix(in oklab, var(--construction-dept-accent) 55%, var(--color-fg));
-    --pdp-eyebrow-color: var(--construction-dept-text);
-    --pdp-badge-bg: var(--construction-dept-surface);
-    --pdp-badge-color: var(--construction-dept-ink);
-    --pdp-badge-radius: 0.25rem;
 }
 
 :root[data-nft-skin="sample"] .c-pdp-page {
     --category-surface: color-mix(in oklab, var(--category-accent) 14%, white);
-    --category-ink: color-mix(in oklab, var(--category-accent) 40%, #242824);
     --construction-dept-accent: var(--category-accent, #8b4b26);
     --construction-dept-surface: var(--category-surface, #efe0d0);
-    --construction-dept-ink: var(--category-ink, #45382c);
-    --construction-dept-text: color-mix(in oklab, var(--construction-dept-accent) 55%, var(--color-fg));
-    --pdp-eyebrow-color: var(--construction-dept-text);
-    --pdp-badge-bg: var(--construction-dept-surface);
-    --pdp-badge-color: var(--construction-dept-ink);
-}
-
-:root[data-nft-skin="sample"] .c-pdp__brand:has(.c-pdp__eyebrow-link) {
-    padding-block-end: 1rem;
-    margin-block-end: 1.25rem;
-    border-block-end: 1px solid var(--construction-dept-surface);
-    --pdp-brand-size: 0.75rem;
-    --pdp-brand-tracking: normal;
-    --pdp-brand-transform: none;
-    font-family: var(--font-accent);
-    font-weight: 400;
-    color: var(--construction-dept-text);
-}
-
-:root[data-nft-skin="sample"] .c-pdp__eyebrow-link {
-    line-height: 1rem;
-    text-underline-offset: 4px;
-}
-
-:root[data-nft-skin="sample"] .c-pdp__badge {
-    padding: 0.375rem 0.75rem;
-    font-weight: 400;
-    line-height: 1rem;
 }
 
 :root[data-nft-skin="sample"] .nebula-product-slider .nft-card-media {
@@ -850,9 +814,9 @@
     }
 }
 
-/* PDP top: the gallery sits on a white panel capped in the department colour; the title keeps
- * its case, and the add to basket button fills the row beside the quantity stepper. */
-:root[data-nft-skin="sample"] .c-pdp__media {
+/* PDP top: the gallery and the buy form sit on white panels; the gallery's is capped in the
+ * department colour, and the add to basket button fills the row beside the quantity stepper. */
+:root[data-nft-skin="sample"] .c-pdp > div:first-of-type {
     align-self: start;
     padding: 1rem;
     border: 1px solid var(--construction-dept-surface);
@@ -866,74 +830,36 @@
         --pdp-gap: 3.5rem;
     }
 
-    :root[data-nft-skin="sample"] .c-pdp__media {
+    :root[data-nft-skin="sample"] .c-pdp > div:first-of-type {
         padding: 1.75rem;
     }
 }
 
-:root[data-nft-skin="sample"] .c-pdp__media .gallery-frame {
+:root[data-nft-skin="sample"] .c-pdp > div:first-of-type .gallery-frame {
     border-radius: 0;
     background: none;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info h1 {
+:root[data-nft-skin="sample"] .c-pdp > div:last-of-type h1 {
     font-size: clamp(2.25rem, 3.75vw, 3rem);
     line-height: 1.25;
     letter-spacing: -0.025em;
     text-transform: none;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info .c-facts {
+:root[data-nft-skin="sample"] .c-pdp > div:last-of-type .c-facts {
     font-size: 0.75rem;
     line-height: 1rem;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info .c-facts:not(.c-facts--tiles) {
-    padding-block-end: 1.25rem;
-    border-block-end: 1px solid var(--color-border);
-}
-
-:root[data-nft-skin="sample"] .c-pdp__info .c-facts:not(.c-facts--tiles) dt {
+:root[data-nft-skin="sample"] .c-pdp > div:last-of-type .c-facts dt {
     font-weight: 400;
     color: var(--color-muted);
 }
 
-/* Key fact tiles: one department tinted passport whose 1px gaps read as rules between cells. */
-:root[data-nft-skin="sample"] .c-pdp__info .c-facts--tiles {
-    --facts-tiles-gap: 1px;
-    --facts-tile-padding: 1rem;
-    --facts-tile-radius: 0;
-    --facts-tile-bg: color-mix(in oklab, var(--construction-dept-accent) 7%, white);
-    margin-block-start: 1.5rem;
-    border: 1px solid var(--construction-dept-surface);
-    border-radius: 0.25rem;
-    background: var(--construction-dept-surface);
-    overflow: hidden;
-}
-
-:root[data-nft-skin="sample"] .c-pdp__info .c-facts--tiles .c-facts__item {
-    gap: 0.5rem;
-}
-
-@media (width < 40rem) {
-    :root[data-nft-skin="sample"] .c-pdp__info .c-facts--tiles {
-        --facts-tile-padding: 0.75rem 1rem;
-    }
-
-    :root[data-nft-skin="sample"] .c-pdp__info .c-facts--tiles .c-facts__item {
-        gap: 1.25rem;
-    }
-}
-
-:root[data-nft-skin="sample"] .c-pdp__info .c-facts--tiles dt {
-    color: var(--construction-dept-accent);
-    font-weight: 400;
-}
-
-:root[data-nft-skin="sample"] .c-pdp__info .c-facts--tiles dd {
-    color: var(--construction-dept-ink);
-    font-size: 0.875rem;
-    line-height: 1.5rem;
+:root[data-nft-skin="sample"] .c-pdp > div:last-of-type .c-pdp-price .price {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
 }
 
 :root[data-nft-skin="sample"] .c-stock-line {
@@ -952,60 +878,74 @@
     background: currentColor;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info .cms-content {
+:root[data-nft-skin="sample"] .c-pdp > div:last-of-type .cms-content {
     color: var(--color-muted);
     font-size: 0.875rem;
     line-height: 1.75rem;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info .price-box .price {
-    font-size: 1.875rem;
-    line-height: 2.25rem;
+:root[data-nft-skin="sample"] .c-pdp > div:last-of-type > form {
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info form > div:has(.qty-stepper) {
+:root[data-nft-skin="sample"] .c-pdp-buy {
     flex-wrap: nowrap;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info form > div:has(.qty-stepper) > .btn {
+:root[data-nft-skin="sample"] .c-pdp-buy .btn.--primary {
     flex: 1;
     justify-content: center;
     min-block-size: 3.5rem;
     font-size: 1rem;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info form + div:has([action*="product_compare"]) button {
+:root[data-nft-skin="sample"] .c-pdp-save button {
     font-size: 1rem;
     font-weight: 400;
     line-height: 1.5rem;
     padding: 0;
 }
 
-/* The delivery, returns and contact lines: the theme's framed card becomes plain ruled lines. */
-:root[data-nft-skin="sample"] .c-pdp__info > .card.--framed {
-    margin-block-start: 1.75rem;
+/* Delivery, returns and help under the buy box: the home trust strip stacked as ruled lines. */
+:root[data-nft-skin="sample"] .sample-pdp-trust {
+    display: grid;
+    gap: 0.75rem;
+    margin: 1.75rem 0 0;
     padding: 1.5rem 0 0;
-    border: 0;
     border-block-start: 1px solid var(--color-border);
-    border-radius: 0;
-    background: none;
+    list-style: none;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info > .card.--framed ul {
-    gap: 0.75rem !important; /* the theme sets the gap inline */
+:root[data-nft-skin="sample"] .sample-pdp-trust li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info > .card.--framed li > span {
-    color: var(--color-muted);
+:root[data-nft-skin="sample"] .sample-pdp-trust svg {
+    flex-shrink: 0;
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+    color: var(--color-accent);
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-trust p {
+    margin: 0;
     font-size: 0.875rem;
-    font-weight: 400;
     line-height: 1.25rem;
 }
 
-:root[data-nft-skin="sample"] .c-pdp__info > .card.--framed a {
-    color: var(--color-fg);
-    font-weight: 500;
+:root[data-nft-skin="sample"] .sample-pdp-trust a {
+    color: var(--color-muted);
     text-decoration: none;
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-trust strong {
+    color: var(--color-fg);
+    font-weight: 600;
 }
 
 :root[data-nft-skin="sample"] .c-pdp-details--panel {

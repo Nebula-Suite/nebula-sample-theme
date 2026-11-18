@@ -8,4 +8,15 @@
             </argument>
         </arguments>
     </type>
+    <type name="Nebula\LayoutStrip\Model\StripRules">
+        <arguments>
+            <argument name="keptBlocks" xsi:type="array">
+                <item name="Nebula_SampleTheme" xsi:type="array">
+                    <item name="catalog_product_view.xml" xsi:type="array">
+                        <item name="sample.pdp.trust" xsi:type="boolean">true</item>
+                    </item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
 </config>
