@@ -1,6 +1,6 @@
 # nebula/sample-theme
 
-The Hollin Yard Supply skin for the Nebula NFT storefront on Nebula Free. A Magento module that requires `nebula/magento2-nft-core` only. No templates, no layout XML, no Tailwind utilities.
+The Brandt Supply skin for the Nebula NFT storefront on Nebula Free. A Magento module that requires `nebula/magento2-nft-core` only. No templates, no layout XML, no Tailwind utilities.
 
 ## What it holds
 
