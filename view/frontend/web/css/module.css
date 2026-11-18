@@ -515,10 +515,6 @@
     line-height: 1.25rem;
 }
 
-:root[data-nft-skin="sample"] .nft-subcats {
-    display: none;
-}
-
 /* Home project cards: copy overlaid on the photo behind a dark scrim, link ending in an arrow. */
 :root[data-nft-skin="sample"] .construction-project {
     display: grid;
@@ -1214,4 +1210,82 @@
 :root[data-nft-skin="sample"] .construction-about .nebula-column > img {
     aspect-ratio: 16 / 9;
     border-radius: var(--radius-surface);
+}
+
+/* Category bottom block: a bordered two column card under the product grid, like the construction checklist band. */
+:root[data-nft-skin="sample"] .sample-category-bottom {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    margin-block: 3rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+    color: var(--color-fg);
+    overflow: hidden;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom > div {
+    padding: clamp(1.25rem, 3.125vw, 2.5rem);
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom > div + div {
+    border-block-start: 1px solid var(--color-border);
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin="sample"] .sample-category-bottom > div + div {
+        border-block-start: 0;
+        border-inline-start: 1px solid var(--color-border);
+    }
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom h2 {
+    margin: 0 0 1rem;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 2rem;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: bottom-step;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom li {
+    display: flex;
+    gap: 0.75rem;
+    padding-block: 0.875rem;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    counter-increment: bottom-step;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom li + li {
+    border-block-start: 1px solid var(--color-border);
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom li::before {
+    content: counter(bottom-step, decimal-leading-zero);
+    flex: none;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom a {
+    color: var(--color-fg);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+@media (max-width: 1023.98px) {
+    :root[data-nft-skin="sample"] .sample-category-bottom {
+        margin-inline: var(--construction-gutter);
+    }
 }
