@@ -419,13 +419,19 @@
     background: none;
 }
 
+@media (min-width: 1024px) {
+    :root[data-nft-skin="sample"] .nft-filters[data-nft-filters-mode="sidebar"] {
+        box-shadow: none;
+    }
+}
+
 /* Product cards: plain body-face names; the CMS link underline also reaches widget grids. */
-:root[data-nft-skin="sample"] .card > a {
+:root[data-nft-skin="sample"] :is(.card > a, .card .card-link) {
     color: var(--color-fg);
     text-decoration: none;
 }
 
-:root[data-nft-skin="sample"] .card > a :is(h2, h3) {
+:root[data-nft-skin="sample"] :is(.card > a, .card .card-link) :is(h2, h3) {
     min-block-size: 3rem;
     font-family: var(--font-body);
     line-height: 1.5rem;
