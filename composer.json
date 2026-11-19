@@ -14,6 +14,9 @@
         "nebula/magento2-nft-core": "*"
     },
     "autoload": {
+        "psr-4": {
+            "Nebula\\SampleTheme\\": ""
+        },
         "files": [
             "registration.php"
         ]
