@@ -504,11 +504,12 @@
 }
 
 :root[data-nft-skin="sample"] .card .card-action .btn.--secondary {
-    padding-block: var(--card-btn-py);
-    padding-inline: var(--card-btn-px);
-    min-block-size: var(--card-btn-min-size);
+    padding-block: var(--card-btn-py, var(--btn-py, 0.375rem));
+    padding-inline: 0.5rem;
+    min-block-size: var(--card-btn-min-size, var(--control-height, auto));
     font-size: 0.875rem;
     line-height: 1.25rem;
+    text-wrap: balance;
 }
 
 /* Home benefits row: icon beside the text, ink title over a muted line, no link styling. */
