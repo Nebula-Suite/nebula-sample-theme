@@ -1304,13 +1304,6 @@
     text-transform: uppercase;
 }
 
-:root[data-nft-skin="sample"] .sample-category-bottom ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    counter-reset: bottom-step;
-}
-
 :root[data-nft-skin="sample"] .sample-category-bottom li {
     display: flex;
     gap: 0.75rem;
@@ -1418,6 +1411,229 @@
     color: var(--color-on-primary);
     font-weight: 600;
     text-decoration: none;
+}
+
+/* Free category hero: the intro block as the beige department panel the Pro hero draws, photo on the right from 48rem. */
+:root[data-nft-skin="sample"] .sample-category-hero {
+    display: grid;
+    margin-block: 1rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-tertiary);
+    color: var(--color-on-tertiary);
+}
+
+:root[data-nft-skin="sample"] .sample-category-hero-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 2rem 1.25rem;
+}
+
+:root[data-nft-skin="sample"] .sample-category-hero p {
+    margin: 0;
+}
+
+:root[data-nft-skin="sample"] .sample-category-hero-eyebrow {
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    line-height: 1rem;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin="sample"] .sample-category-hero-intro {
+    max-width: 42rem;
+    font-size: 1.125rem;
+    line-height: 1.625;
+}
+
+:root[data-nft-skin="sample"] .sample-category-hero-link {
+    padding-block-end: 0.25rem;
+    border-block-end: 1px solid currentColor;
+    color: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+:root[data-nft-skin="sample"] .sample-category-hero-link::after {
+    content: "\2192" / "";
+    margin-inline-start: 1rem;
+}
+
+:root[data-nft-skin="sample"] .sample-category-hero img {
+    display: none;
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin="sample"] .sample-category-hero {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+
+    :root[data-nft-skin="sample"] .sample-category-hero-body {
+        justify-content: center;
+        padding: 3rem;
+    }
+
+    :root[data-nft-skin="sample"] .sample-category-hero img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-height: 20rem;
+        padding: 1.5rem;
+        border-inline-start: 1px solid var(--color-border);
+        background: var(--construction-bay-paper);
+        object-fit: contain;
+    }
+}
+
+/* Tip strip: one ruled line under the hero, label left, link pushed right. */
+:root[data-nft-skin="sample"] .sample-tip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+    margin-block: 0 1.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    color: var(--color-fg);
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin="sample"] .sample-tip strong {
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin="sample"] .sample-tip a {
+    margin-inline-start: auto;
+    color: var(--construction-rust);
+    font-weight: 600;
+    text-underline-offset: 4px;
+}
+
+/* Bottom block parts: the notebook intro beside a numbered checklist, then three next step cards. */
+:root[data-nft-skin="sample"] .sample-category-bottom p {
+    margin: 0 0 1rem;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom .sample-category-bottom-eyebrow,
+:root[data-nft-skin="sample"] .sample-category-next p {
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    line-height: 1rem;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: bottom-step;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom ol li {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0.125rem 0;
+    padding-block: 0.875rem;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    counter-increment: bottom-step;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom ol li::before {
+    content: counter(bottom-step, decimal-leading-zero);
+    grid-row: span 2;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom ol strong {
+    font-weight: 600;
+}
+
+:root[data-nft-skin="sample"] .sample-category-bottom ol span {
+    color: var(--color-muted);
+}
+
+:root[data-nft-skin="sample"] .sample-category-next {
+    margin-block: 0 3rem;
+}
+
+:root[data-nft-skin="sample"] .sample-category-next h2 {
+    margin: 0 0 1.25rem;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 2rem;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin="sample"] .sample-category-next ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+:root[data-nft-skin="sample"] .sample-category-next li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 4rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.25rem 1rem;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin="sample"] .sample-category-next img {
+    grid-row: span 2;
+    width: 4rem;
+    height: 4rem;
+    object-fit: cover;
+}
+
+:root[data-nft-skin="sample"] .sample-category-next p {
+    margin: 0;
+}
+
+:root[data-nft-skin="sample"] .sample-category-next a {
+    color: var(--color-fg);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+:root[data-nft-skin="sample"] .sample-category-next a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+@media (max-width: 1023.98px) {
+    :root[data-nft-skin="sample"] .sample-category-next {
+        margin-inline: var(--construction-gutter);
+    }
+}
+
+/* A subcategory without an image keeps only its name, so the chip shows no empty box. */
+:root[data-nft-skin="sample"] .nft-subcats a > span:first-child:not(:has(img)) {
+    display: none;
 }
 
 :root[data-nft-skin="sample"] .cms-page-view .nebula-columns {
