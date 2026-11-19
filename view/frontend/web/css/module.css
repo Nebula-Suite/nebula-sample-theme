@@ -209,12 +209,6 @@
     line-height: 1.05;
 }
 
-/* The banner padding leaves 302px at 390, and the 36px headline needs 337px, so the floor is 2rem. */
-:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-headline {
-    font-size: clamp(2rem, 3.5vw, 3.15rem);
-    line-height: 1.05;
-}
-
 :root[data-nft-skin="sample"] .category-hero .nebula-banner-intro {
     max-width: 42rem;
     margin-top: 1rem;
@@ -1243,4 +1237,189 @@
     :root[data-nft-skin="sample"] .sample-category-bottom {
         margin-inline: var(--construction-gutter);
     }
+}
+
+/* CMS pages without NFT Pro: Free compiles none of the CMS component CSS, so the skin lays out the
+ * page hero, the guide card beside the text column and the closing call to action itself. */
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-media {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-banner-content,
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-content.nebula-banner-backdrop--dark {
+    padding: 2rem 1.5rem;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-lead-in {
+    margin: 0;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-headline {
+    margin: 0;
+    color: inherit;
+    font-family: var(--font-heading);
+    text-transform: var(--banner-title-transform);
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-intro {
+    max-width: 36rem;
+    font-size: 1.25rem;
+    line-height: 1.6;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-btn--primary {
+    display: inline-flex;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-control);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-column {
+    padding: 0;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-card--boxed {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-control);
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-card-body {
+    padding: 1.25rem;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-row > .nebula-banner {
+    width: 100%;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-card-eyebrow {
+    margin: 0 0 1rem;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-card-text ol {
+    margin: 0 0 1.5rem;
+    padding-inline-start: 1.5rem;
+    list-style: decimal;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-card-link {
+    font-weight: 600;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .sample-about-text > .nebula-heading:not(:first-child) {
+    margin-block-start: 2.5rem;
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin="sample"] .cms-page-view .nebula-banner:has(> .nebula-banner-media) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    :root[data-nft-skin="sample"] .cms-page-view .nebula-banner-media {
+        order: 2;
+        aspect-ratio: auto;
+        min-height: 20rem;
+    }
+
+    :root[data-nft-skin="sample"] .cms-page-view .nebula-banner-content {
+        padding: 3rem 1.5rem;
+    }
+
+    :root[data-nft-skin="sample"] .cms-page-view .nebula-columns {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+        gap: 3rem;
+    }
+}
+
+:root[data-nft-skin="sample"] .sample-contact-intro {
+    margin-block-end: 2rem;
+}
+
+:root[data-nft-skin="sample"] .sample-contact-eyebrow {
+    margin: 0;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    font-weight: 600;
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin="sample"] .sample-contact-title {
+    margin-block: 0.5rem 0;
+    font-family: var(--font-heading);
+}
+
+:root[data-nft-skin="sample"] .sample-contact-lead {
+    max-width: 42rem;
+    margin-block: 0.5rem 0;
+    color: var(--color-muted);
+}
+
+:root[data-nft-skin="sample"] .sample-about-text {
+    max-width: 44rem;
+}
+
+/* The banner padding leaves 302px at 390, and the 36px headline needs 337px, so the floor is 2rem. */
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-headline {
+    font-size: clamp(2rem, 3.5vw, 3.15rem);
+    line-height: 1.05;
+}
+
+/* The banner padding leaves 302px at 390, and the 36px headline needs 337px, so the floor is 2rem. */
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-headline {
+    font-size: clamp(2rem, 3.5vw, 3.15rem);
+    line-height: 1.05;
 }
