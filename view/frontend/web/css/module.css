@@ -900,11 +900,11 @@
 }
 
 :root[data-nft-skin="sample"] .c-pdp-buy {
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
 }
 
 :root[data-nft-skin="sample"] .c-pdp-buy .btn.--primary {
-    flex: 1;
+    flex: 1 1 100%;
     justify-content: center;
     min-block-size: 3.5rem;
     font-size: 1rem;
@@ -917,13 +917,28 @@
     padding: 0;
 }
 
-/* Delivery, returns and help under the buy box: the home trust strip stacked as ruled lines. */
-:root[data-nft-skin="sample"] .sample-pdp-trust {
+/* Delivery, returns and help under the buy box, and the project notebook below it, as white cards. */
+:root[data-nft-skin="sample"] :is(.sample-pdp-trust, .sample-pdp-notebook > div) {
+    margin-block-start: 1.25rem;
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin="sample"] :is(.sample-pdp-trust, .sample-pdp-notebook) h2 {
+    margin: 0 0 0.75rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin="sample"] :is(.sample-pdp-trust, .sample-pdp-notebook) ul {
     display: grid;
     gap: 0.75rem;
-    margin: 1.75rem 0 0;
-    padding: 1.5rem 0 0;
-    border-block-start: 1px solid var(--color-border);
+    margin: 0;
+    padding: 0;
     list-style: none;
 }
 
@@ -952,6 +967,45 @@
 }
 
 :root[data-nft-skin="sample"] .sample-pdp-trust strong {
+    color: var(--color-fg);
+    font-weight: 600;
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-notebook li {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-notebook__panel li {
+    padding-inline-start: 1.75rem;
+    position: relative;
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-notebook__panel li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.125rem;
+    inline-size: 1rem;
+    block-size: 1rem;
+    border: 2px solid var(--color-accent);
+    border-radius: 0.2rem;
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-notebook__next a {
+    display: grid;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    color: var(--color-muted);
+    text-decoration: none;
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-notebook__next a:is(:hover, :focus-visible) {
+    border-color: var(--color-accent);
+}
+
+:root[data-nft-skin="sample"] .sample-pdp-notebook__next strong {
     color: var(--color-fg);
     font-weight: 600;
 }
