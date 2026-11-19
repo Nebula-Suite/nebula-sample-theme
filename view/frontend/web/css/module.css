@@ -85,6 +85,22 @@
     text-transform: var(--section-title-transform);
 }
 
+/* Plain HTML pages (about, shipping, policies) carry no builder heading classes, so they take the title tokens here. */
+:root[data-nft-skin="sample"] .cms-page-title {
+    font-family: var(--font-heading);
+    font-size: var(--page-title-size);
+    line-height: var(--page-title-line-height);
+    text-transform: var(--page-title-transform);
+}
+
+:root[data-nft-skin="sample"] .cms-page-content > h2 {
+    font-family: var(--font-heading);
+    font-size: var(--section-title-size);
+    line-height: var(--section-title-line-height);
+    letter-spacing: var(--section-title-letter-spacing);
+    text-transform: var(--section-title-transform);
+}
+
 /* Page container: one 90rem shell with a fluid gutter, so header, content, banners and footer share a left edge. */
 :root[data-nft-skin="sample"] {
     --page-gutter: clamp(1.25rem, 4vw, 4rem);
