@@ -8,6 +8,7 @@ The Brandt Supply skin for the Nebula NFT storefront on Nebula Free. A Magento m
 * The construction look: orange primary, ink secondary, warm beige surfaces, condensed headings. Tokens, fonts, Free variant picks and layout flags. The skin is light only; the surfaces stay light under the dark class.
 * `view/frontend/web/css/module.css`, the construction skin rules scoped to `data-nft-skin="sample"`: header, department tiles, product cards, PDP, footer and the home sections.
 * Self hosted IBM Plex Sans, IBM Plex Mono and Barlow Condensed (700), with their OFL licences.
+* `i18n/en_US.csv`, `en_GB.csv` and `en_IE.csv`: the product page "More Information" tab reads "Specifications", as on construction. It applies to the whole store view.
 
 ## Activation
 

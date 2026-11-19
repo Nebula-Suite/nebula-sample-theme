@@ -960,6 +960,43 @@
     border-radius: 0.25rem;
 }
 
+/* Free renders the plain tabs variant; the skin boxes it as construction's jump-tabs panel. */
+:root[data-nft-skin="sample"] .c-pdp-details:not(.c-pdp-details--panel) {
+    margin-block-start: 2rem;
+    padding: 2.25rem;
+    border-width: 1px;
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+}
+
+@media (width < 30rem) {
+    :root[data-nft-skin="sample"] .c-pdp-details:not(.c-pdp-details--panel) {
+        padding: 1.25rem;
+    }
+}
+
+:root[data-nft-skin="sample"] .c-pdp-details:not(.c-pdp-details--panel) .tabs > [role="group"] {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin="sample"] .c-pdp-details:not(.c-pdp-details--panel) .tabs > [role="group"] > label {
+    font-weight: 600;
+}
+
+:root[data-nft-skin="sample"] .c-pdp-details:not(.c-pdp-details--panel) .cms-content h3 {
+    margin-block: 1.75rem 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.75rem;
+}
+
+:root[data-nft-skin="sample"] .c-pdp-details:not(.c-pdp-details--panel) .cms-content li + li {
+    margin-block-start: 0.5rem;
+}
+
 :root[data-nft-skin="sample"] :is(.c-pdp-details h3, #reviews h2, #review-form h2) {
     font-family: var(--font-body);
 }
