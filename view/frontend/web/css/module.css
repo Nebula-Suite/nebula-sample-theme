@@ -475,9 +475,40 @@
     border-block-start: 3px solid var(--color-tertiary);
 }
 
-:root[data-nft-skin="sample"] .c-card__brand {
+:root[data-nft-skin="sample"] .card-brand {
     font-family: var(--font-accent);
     font-weight: 400;
+}
+
+/* The material tag (card size line); price and button sit at the card foot so a row
+   with and without a tag still lines up. */
+:root[data-nft-skin="sample"] .card .card-size {
+    align-self: flex-start;
+    margin-block-start: 0.5rem;
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--card-chip-radius);
+    background: var(--card-chip-bg);
+    color: var(--card-chip-color);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+:root[data-nft-skin="sample"] .card .card-price {
+    margin-block-start: auto;
+    padding-block-start: 0.75rem;
+}
+
+:root[data-nft-skin="sample"] .card .card-action {
+    margin-block-start: 0;
+}
+
+:root[data-nft-skin="sample"] .card .card-action .btn.--secondary {
+    padding-block: var(--card-btn-py);
+    padding-inline: var(--card-btn-px);
+    min-block-size: var(--card-btn-min-size);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
 }
 
 /* Home benefits row: icon beside the text, ink title over a muted line, no link styling. */
