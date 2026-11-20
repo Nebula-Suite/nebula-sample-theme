@@ -158,7 +158,8 @@
 /* Construction accents: tip links and the paper behind the category hero image. */
 :root[data-nft-skin="sample"] {
     --construction-rust: #8b4b26;
-    --construction-bay-paper: #f8f1e9;
+    --construction-rust-text: light-dark(#8b4b26, #f0a77f);
+    --construction-bay-paper: light-dark(#f8f1e9, #111827);
 }
 
 /* Department tiles carry their bay number, in catalog (menu) order like the category page eyebrows.
@@ -174,18 +175,20 @@
     max-width: calc(90rem - 2 * var(--construction-gutter));
 }
 
-/* The surfaces stay light under .dark, so every text colour the frontend flips to a light half keeps its light-page half. */
 :root[data-nft-skin="sample"] {
-    --color-accent: oklch(from var(--color-primary) min(l, 0.45) c h);
-    --color-error: #d40000;
-    --shadow-color: #0000001a;
-    --stock-line-color: oklch(from var(--color-success) min(l, 0.5) c h);
-    --bundle-ok: #15803d;
-    --bundle-warn: #8a5a00;
+    --color-accent: light-dark(
+        oklch(from var(--color-primary) min(l, 0.45) c h),
+        oklch(from var(--color-primary) max(l, 0.8) c h)
+    );
+    --color-error: light-dark(#d40000, #ff6467);
+    --shadow-color: light-dark(#0000001a, #03040740);
+    --stock-line-color: light-dark(oklch(from var(--color-success) min(l, 0.5) c h), var(--color-success));
+    --bundle-ok: light-dark(#15803d, #16a34a);
+    --bundle-warn: light-dark(#8a5a00, #f09e2e);
 }
 
 :root[data-nft-skin="sample"] .c-stock-note {
-    color: oklch(from var(--color-warning, #f09e2e) min(l, 0.55) c h);
+    color: light-dark(oklch(from var(--color-warning, #f09e2e) min(l, 0.55) c h), var(--color-warning, #f09e2e));
 }
 
 /* Site chrome: ink announcement bar and footer, orange newsletter band. */
@@ -259,7 +262,7 @@
 }
 
 :root[data-nft-skin="sample"] .nft-nav-link.--highlight {
-    color: oklch(0.45 0.177 43.7);
+    color: light-dark(oklch(0.45 0.177 43.7), oklch(0.8 0.12 43.7));
 }
 
 :root[data-nft-skin="sample"] .newsletter-band {
@@ -286,7 +289,7 @@
 }
 
 :root[data-nft-skin="sample"] .newsletter-band .c-input::placeholder {
-    color: color-mix(in srgb, var(--band-fg) 70%, transparent);
+    color: var(--band-fg);
 }
 
 :root[data-nft-skin="sample"] .newsletter-band .btn {
@@ -382,7 +385,7 @@
 /* Home benefits row: icon beside the text, ink title over a muted line, no link styling. */
 :root[data-nft-skin="sample"] .construction-benefits {
     padding-block: 0;
-    --construction-about-muted: #60645c;
+    --construction-about-muted: var(--color-muted);
 }
 
 :root[data-nft-skin="sample"] .construction-benefits .nebula-columns {
@@ -528,7 +531,7 @@
 /* Home about band: ruled top edge, wide column gap, mono eyebrow and plain ink link. */
 :root[data-nft-skin="sample"] .construction-about {
     border-block-start: 1px solid var(--color-border);
-    --construction-about-muted: #60645c;
+    --construction-about-muted: var(--color-muted);
 }
 
 :root[data-nft-skin="sample"] .construction-about .nebula-columns {
@@ -569,14 +572,14 @@
 
 /* PDP panels take the department tokens: one default here, the category accent when it has one. */
 :root[data-nft-skin="sample"] {
-    --construction-dept-surface: #efe0d0;
-    --construction-dept-accent: #8b4b26;
+    --construction-dept-surface: var(--color-tertiary);
+    --construction-dept-accent: light-dark(#8b4b26, #f0a77f);
 }
 
 :root[data-nft-skin="sample"] .c-pdp-page {
-    --category-surface: color-mix(in oklab, var(--category-accent) 14%, white);
-    --construction-dept-accent: var(--category-accent, #8b4b26);
-    --construction-dept-surface: var(--category-surface, #efe0d0);
+    --category-surface: color-mix(in oklab, var(--category-accent) 14%, var(--color-surface));
+    --construction-dept-accent: var(--category-accent, light-dark(#8b4b26, #f0a77f));
+    --construction-dept-surface: var(--category-surface, var(--color-tertiary));
 }
 
 :root[data-nft-skin="sample"] .nebula-product-slider .nft-card-media {
@@ -620,7 +623,7 @@
 }
 
 :root[data-nft-skin="sample"] .nebula-text:has(+ .nebula-heading + .nebula-link-row) p {
-    color: #60645c;
+    color: var(--color-muted);
     font-family: var(--font-accent);
     font-size: var(--eyebrow-size);
     letter-spacing: var(--eyebrow-letter-spacing);
@@ -1418,7 +1421,7 @@
 
 :root[data-nft-skin="sample"] .sample-tip a {
     margin-inline-start: auto;
-    color: var(--construction-rust);
+    color: var(--construction-rust-text);
     font-weight: 600;
     text-underline-offset: 4px;
 }

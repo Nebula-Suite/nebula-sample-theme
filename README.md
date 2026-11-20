@@ -5,7 +5,7 @@ The Brandt Supply skin for the Nebula NFT storefront on Nebula Free. A Magento m
 ## What it holds
 
 * `view/frontend/skins/sample.json`, registered in `etc/di.xml` under the `skins` argument of the NFT skin registry. Skin key `sample`.
-* The construction look: orange primary, ink secondary, warm beige surfaces, condensed headings. Tokens, fonts, Free variant picks and layout flags. The skin is light only; the surfaces stay light under the dark class.
+* The construction look: orange primary, ink secondary, warm beige surfaces, condensed headings. Tokens, fonts, Free variant picks and layout flags. Every colour is a light/dark pair, with the dark halves taken from the default Pro palette.
 * `view/frontend/web/css/module.css`, the construction skin rules scoped to `data-nft-skin="sample"`: header, department tiles, product cards, PDP, footer and the home sections.
 * Search results put the breadcrumb in the content column below the title, as on construction. The NFT theme's own search layout places it above the title and theme files merge after module files, so `Observer/LateHandles.php` adds the `sample_search_breadcrumbs` handle after `catalogsearch_result_index` and that handle carries the move. The move is a kept block for the layout strip in `etc/di.xml`.
 * Self hosted IBM Plex Sans, IBM Plex Mono and Barlow Condensed (700), with their OFL licences.
