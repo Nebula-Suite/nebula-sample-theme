@@ -23,18 +23,16 @@
     font-display: swap;
 }
 
-/* Home department tiles: bordered cards on the row flag, a counted index top left, the image
- * contained above a ruled footer of name and arrow. */
+/* Home department tiles: bordered cards on the row flag, the department's bay number top left, the
+ * image contained above a ruled footer of name and arrow. */
 :root[data-nft-skin="sample"] .nebula-category-grid {
     gap: 1.25rem;
-    counter-reset: construction-department;
 }
 
 :root[data-nft-skin="sample"] .nebula-category-grid > .nebula-category-card {
     --category-arrow-rotate: -45deg;
     --category-arrow-color: var(--color-accent);
     position: relative;
-    counter-increment: construction-department;
     border: 1px solid var(--color-border);
     border-radius: 0.25rem;
     background: var(--color-surface);
@@ -42,7 +40,7 @@
 }
 
 :root[data-nft-skin="sample"] .nebula-category-grid > .nebula-category-card::before {
-    content: counter(construction-department, decimal-leading-zero);
+    content: var(--construction-bay, none);
     position: absolute;
     inset-block-start: 1rem;
     inset-inline-start: 1rem;
@@ -157,150 +155,19 @@
     }
 }
 
-:root[data-nft-skin="sample"] .category-hero {
-    max-width: 90rem;
-    margin-inline: auto;
-    padding-inline: var(--construction-gutter);
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-row.max-w-7xl,
-:root[data-nft-skin="sample"] .category-hero .nebula-row > .w-full {
-    max-width: none;
-    padding-inline: 0;
-}
-
-/* Category hero: beige panel, bay badge before the department, photo on a paler bay with the outlined
-   bay number behind it. The bay number follows the department in the category path. */
+/* Construction accents: tip links and the paper behind the category hero image. */
 :root[data-nft-skin="sample"] {
     --construction-rust: #8b4b26;
     --construction-bay-paper: #f8f1e9;
 }
 
-:root[data-nft-skin="sample"] [class*="categorypath-building-materials"] { --construction-bay: "01"; }
-:root[data-nft-skin="sample"] [class*="categorypath-tools-workshop"] { --construction-bay: "02"; }
-:root[data-nft-skin="sample"] [class*="categorypath-paint-decorating"] { --construction-bay: "03"; }
-:root[data-nft-skin="sample"] [class*="categorypath-electrical-lighting"] { --construction-bay: "04"; }
-:root[data-nft-skin="sample"] [class*="categorypath-garden-site"] { --construction-bay: "05"; }
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner {
-    min-height: 0;
-    border: 1px solid var(--color-border);
-    color: var(--color-on-tertiary);
-    background: var(--color-tertiary);
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner-content {
-    gap: 0;
-    padding: 2rem 1.25rem;
-    color: inherit;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner-lead-in {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    font-family: var(--font-accent);
-    font-size: 0.75rem;
-    font-weight: 400;
-    letter-spacing: 0.05em;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner-lead-in::before {
-    content: var(--construction-bay, none);
-    display: grid;
-    place-items: center;
-    width: 2rem;
-    height: 2rem;
-    background: var(--construction-rust);
-    color: #fff;
-    font-weight: 600;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner-headline {
-    margin-top: 1.25rem;
-    font-size: clamp(2.25rem, 3.5vw, 3.15rem);
-    line-height: 1.05;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner-intro {
-    max-width: 42rem;
-    margin-top: 1rem;
-    font-size: 1rem;
-    line-height: 1.625;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner-actions {
-    margin-top: 1.5rem;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-btn {
-    padding: 0 0 0.25rem;
-    border: 0;
-    border-bottom: 1px solid currentColor;
-    border-radius: 0;
-    background: none;
-    color: inherit;
-    font-size: 0.875rem;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-btn::after {
-    content: "\2193" / "";
-    margin-inline-start: 1.25rem;
-}
-
-:root[data-nft-skin="sample"] .category-hero .nebula-banner-media {
-    display: none;
-    background: var(--construction-bay-paper);
-}
-
-@media (min-width: 768px) {
-    :root[data-nft-skin="sample"] .category-hero .nebula-banner.grid {
-        grid-template-columns: 2fr 1fr;
-    }
-
-    :root[data-nft-skin="sample"] .category-hero .nebula-banner-content {
-        padding: 2.5rem 4vw;
-    }
-
-    :root[data-nft-skin="sample"] .category-hero .nebula-banner-media {
-        display: block;
-        position: relative;
-        overflow: hidden;
-    }
-
-    :root[data-nft-skin="sample"] .category-hero .nebula-banner-media::before {
-        content: var(--construction-bay, none);
-        position: absolute;
-        top: 0;
-        right: 1rem;
-        color: color-mix(in srgb, var(--construction-rust) 12%, transparent);
-        font-family: var(--font-heading);
-        font-size: 11.7rem;
-        line-height: 1;
-        pointer-events: none;
-    }
-
-    :root[data-nft-skin="sample"] .category-hero .nebula-banner-media::after {
-        content: "MATERIALS / TOOLS / POSSIBILITIES";
-        position: absolute;
-        bottom: 0.75rem;
-        left: 1.5rem;
-        color: var(--construction-rust);
-        font-family: var(--font-accent);
-        font-size: 0.75rem;
-        letter-spacing: 0.1em;
-    }
-
-    :root[data-nft-skin="sample"] .category-hero .nebula-banner-img {
-        position: absolute;
-        z-index: 10;
-        inset: 1.5rem 1.5rem 2.75rem;
-        width: calc(100% - 3rem);
-        height: calc(100% - 4.25rem);
-        object-fit: contain;
-        mix-blend-mode: multiply;
-    }
-}
+/* Department tiles carry their bay number, in catalog (menu) order like the category page eyebrows.
+   Subcategory tiles carry none. */
+:root[data-nft-skin="sample"] .nebula-category-card[href="/building-materials.html"] { --construction-bay: "01"; }
+:root[data-nft-skin="sample"] .nebula-category-card[href="/tools-workshop.html"] { --construction-bay: "02"; }
+:root[data-nft-skin="sample"] .nebula-category-card[href="/paint-decorating.html"] { --construction-bay: "03"; }
+:root[data-nft-skin="sample"] .nebula-category-card[href="/electrical-lighting.html"] { --construction-bay: "04"; }
+:root[data-nft-skin="sample"] .nebula-category-card[href="/garden-site.html"] { --construction-bay: "05"; }
 
 :root[data-nft-skin="sample"] .nebula-banner.max-w-7xl:not(.max-w-7xl *) {
     width: calc(100% - 2 * var(--construction-gutter));
