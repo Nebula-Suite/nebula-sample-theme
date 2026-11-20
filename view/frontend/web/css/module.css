@@ -1291,6 +1291,14 @@
     text-transform: var(--eyebrow-transform);
 }
 
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-banner-lead-in {
+    color: #c5c8c0;
+}
+
+:root[data-nft-skin="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-btn--secondary {
+    color: #ffffff;
+}
+
 :root[data-nft-skin="sample"] .cms-page-view .nebula-banner-headline {
     margin: 0;
     color: inherit;
@@ -1569,7 +1577,7 @@
     width: 100%;
 }
 
-:root[data-nft-skin="sample"] .cms-page-view .nebula-card-eyebrow {
+:root[data-nft-skin="sample"] .cms-page-view .nebula-card:not(.construction-project) .nebula-card-eyebrow {
     margin: 0 0 1rem;
     color: var(--color-muted);
     font-family: var(--font-accent);
