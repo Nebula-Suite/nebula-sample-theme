@@ -125,7 +125,7 @@
         }
     },
     "variants": {
-        "header": "classic",
+        "header": "compact",
         "menu": "inline",
         "footer": "columns",
         "card": "framed",

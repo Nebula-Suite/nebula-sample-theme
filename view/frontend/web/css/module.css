@@ -176,14 +176,11 @@
     --construction-bay-paper: #f8f1e9;
 }
 
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-building-materials"] { --construction-bay: "01"; }
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-tools-workshop"] { --construction-bay: "02"; }
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-paint-decorating"] { --construction-bay: "03"; }
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-plumbing-heating"] { --construction-bay: "04"; }
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-electrical-lighting"] { --construction-bay: "05"; }
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-hardware-fasteners"] { --construction-bay: "06"; }
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-flooring-tiling-doors"] { --construction-bay: "07"; }
-:root[data-nft-skin="sample"] [class*="categorypath-construction-diy-garden-site"] { --construction-bay: "08"; }
+:root[data-nft-skin="sample"] [class*="categorypath-building-materials"] { --construction-bay: "01"; }
+:root[data-nft-skin="sample"] [class*="categorypath-tools-workshop"] { --construction-bay: "02"; }
+:root[data-nft-skin="sample"] [class*="categorypath-paint-decorating"] { --construction-bay: "03"; }
+:root[data-nft-skin="sample"] [class*="categorypath-electrical-lighting"] { --construction-bay: "04"; }
+:root[data-nft-skin="sample"] [class*="categorypath-garden-site"] { --construction-bay: "05"; }
 
 :root[data-nft-skin="sample"] .category-hero .nebula-banner {
     min-height: 0;
@@ -1786,4 +1783,11 @@
 :root[data-nft-skin="sample"] .cms-page-view .nebula-banner-headline {
     font-size: clamp(2rem, 3.5vw, 3.15rem);
     line-height: 1.05;
+}
+
+:root[data-nft-skin="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-arrow {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    color: var(--category-arrow-color);
+    rotate: var(--category-arrow-rotate);
 }
