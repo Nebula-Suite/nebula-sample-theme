@@ -5,6 +5,8 @@
         <arguments>
             <argument name="skins" xsi:type="array">
                 <item name="sample" xsi:type="string">Nebula_SampleTheme::skins/sample.json</item>
+                <item name="sample-harbour" xsi:type="string">Nebula_SampleTheme::skins/sample-harbour.json</item>
+                <item name="sample-orchard" xsi:type="string">Nebula_SampleTheme::skins/sample-orchard.json</item>
             </argument>
         </arguments>
     </type>

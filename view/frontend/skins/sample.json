@@ -92,7 +92,16 @@
         "--footer-centre-size": "0.75rem",
         "--footer-centre-tracking": "0.1em",
         "--footer-centre-transform": "uppercase",
-        "--footer-columns-gap": "2.5rem"
+        "--footer-columns-gap": "2.5rem",
+        "--construction-rust-text": "light-dark(#8b4b26, #f0a77f)",
+        "--construction-bay-paper": "light-dark(#f8f1e9, #111827)",
+        "--construction-ink": "#242824",
+        "--construction-chalk": "#f5f4ef",
+        "--construction-ink-muted": "#c5c8c0",
+        "--construction-ink-line": "#4c504a",
+        "--construction-on-ink-accent": "var(--color-primary)",
+        "--construction-nav-highlight": "light-dark(oklch(0.45 0.177 43.7), oklch(0.8 0.12 43.7))",
+        "--construction-overlay-top": "62%"
     },
     "fonts": {
         "body": {
