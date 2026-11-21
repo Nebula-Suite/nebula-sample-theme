@@ -270,7 +270,7 @@
 }
 
 :root[data-nft-skin|="sample"] .newsletter-band .c-input {
-    border-color: color-mix(in srgb, var(--band-fg) 30%, transparent);
+    border-color: color-mix(in srgb, var(--band-fg) 85%, transparent);
     background: none;
     color: var(--band-fg);
 }
