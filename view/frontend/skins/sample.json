@@ -22,7 +22,7 @@
         "--card-btn-bg": "var(--color-primary)",
         "--card-btn-color": "var(--color-on-primary)",
         "--card-btn-border-width": "1px",
-        "--card-btn-stroke": "var(--color-primary)",
+        "--card-btn-stroke": "var(--construction-rust-text)",
         "--card-btn-hover-bg": "var(--color-fg)",
         "--card-btn-hover-color": "var(--color-bg)",
         "--card-btn-hover-stroke": "var(--color-fg)",
