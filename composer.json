@@ -2,7 +2,7 @@
     "name": "nebula/sample-theme",
     "description": "Brandt Supply skin for the Nebula NFT storefront (Free): tokens, fonts, Free variant picks and flags.",
     "type": "magento2-module",
-    "license": "proprietary",
+    "license": ["OSL-3.0", "AFL-3.0"],
     "authors": [
         {
             "name": "Siteation",
