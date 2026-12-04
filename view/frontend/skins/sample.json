@@ -130,6 +130,9 @@
             "fallbacks": [
                 "ui-monospace",
                 "monospace"
+            ],
+            "preload": [
+                "Nebula_SampleTheme::fonts/ibm-plex-mono-latin-400.woff2"
             ]
         }
     },
