@@ -621,10 +621,6 @@
     font-size: 1.25rem;
 }
 
-:root[data-nft-skin|="sample"] .nebula-product-slider .card .btn.--primary::after {
-    content: " +";
-}
-
 :root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
