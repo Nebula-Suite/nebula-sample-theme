@@ -441,6 +441,35 @@
     color: #ffffff;
 }
 
+:root[data-nft-skin|="sample"] .construction-project:not(:only-child) {
+    border-radius: 0;
+}
+
+:root[data-nft-skin|="sample"] .construction-project:first-child:not(:only-child) {
+    border-start-start-radius: 0.25rem;
+    border-start-end-radius: 0.25rem;
+}
+
+:root[data-nft-skin|="sample"] .construction-project:last-child:not(:only-child) {
+    border-end-start-radius: 0.25rem;
+    border-end-end-radius: 0.25rem;
+}
+
+@media (min-width: 64rem) {
+    :root[data-nft-skin|="sample"] .construction-project:first-child:not(:only-child) {
+        border-start-end-radius: 0;
+        border-end-start-radius: 0.25rem;
+        border-end-end-radius: 0;
+    }
+
+    :root[data-nft-skin|="sample"] .construction-project:last-child:not(:only-child) {
+        border-start-start-radius: 0;
+        border-start-end-radius: 0.25rem;
+        border-end-start-radius: 0;
+        border-end-end-radius: 0.25rem;
+    }
+}
+
 :root[data-nft-skin|="sample"] .construction-project > * {
     grid-area: 1 / 1;
 }
@@ -505,10 +534,19 @@
 }
 
 :root[data-nft-skin|="sample"] .construction-project .nebula-card-link {
-    color: #ffffff;
+    align-self: flex-start;
+    margin-block-start: 0.5rem;
+    padding: 0.625rem 1rem;
+    border-radius: 0.25rem;
+    background: #ffffff;
+    color: var(--construction-ink);
     font-size: 0.875rem;
     font-weight: 600;
-    text-decoration: underline;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-link:hover {
+    background: var(--construction-on-ink-accent);
 }
 
 :root[data-nft-skin|="sample"] .construction-project .nebula-card-link::after {
@@ -607,6 +645,7 @@
 :root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) > .nebula-link-row {
     grid-column: 2;
     grid-row: 2;
+    margin-block-end: 1.5rem;
 }
 
 :root[data-nft-skin|="sample"] .nebula-text:has(+ .nebula-heading + .nebula-link-row) p {
@@ -620,9 +659,19 @@
 }
 
 :root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-fg);
+    border-radius: 0.25rem;
     color: var(--color-fg);
     font-size: 0.875rem;
     font-weight: 600;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link:hover {
+    background: var(--color-fg);
+    color: var(--color-bg);
     text-decoration: none;
 }
 
