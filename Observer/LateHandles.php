@@ -9,7 +9,7 @@ use Magento\Framework\Event\ObserverInterface;
 use Magento\Framework\View\LayoutInterface;
 
 /**
- * Adds a sample handle after a page handle whose NFT theme file places an element the skin moves.
+ * Adds a sample handle after a page handle whose Nebula Storefront theme file places an element the skin moves.
  *
  * Theme layout files merge after module files within one handle, so a move in the skin's own
  * catalogsearch_result_index.xml loses to the theme's; a handle added here merges after both.
