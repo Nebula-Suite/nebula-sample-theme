@@ -1,6 +1,6 @@
 # nebula/sample-theme
 
-The Brandt Supply skin for the Nebula NFT storefront on Nebula Free. Tokens, colour skins, variants and activation are described in [The sample skin](../../docs/developer/theming/sample-skin.md).
+The Brandt Supply skin for Nebula Storefront on Nebula Free. Tokens, colour skins, variants and activation are described in [The sample skin](../../docs/developer/theming/sample-skin.md).
 
 This repository is a read-only mirror. Edit the package in the source: [Nebula-Suite/nebula-sample](https://github.com/Nebula-Suite/nebula-sample/tree/main/packages/sample-theme).
 
