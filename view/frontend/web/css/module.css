@@ -26,7 +26,8 @@
 /* Home department tiles: bordered cards on the row flag, the department's bay number top left, the
  * image contained above a ruled footer of name and arrow. */
 :root[data-nft-skin|="sample"] .nebula-category-grid {
-    gap: 1.25rem;
+    --_gap: 1.25rem;
+    gap: var(--_gap);
 }
 
 :root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card {
@@ -117,25 +118,6 @@
 /* The widget template pads its own section with the page gutter, but the home row around the slider already carries it. */
 :root[data-nft-skin|="sample"] .nebula-product-slider .container {
     padding-inline: 0;
-}
-
-/* Listing grid: two columns on small screens, three beside the sidebar, four from 80rem. */
-:root[data-nft-skin|="sample"] .page-layout-2columns-left ol.auto-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 1rem;
-}
-
-@media (min-width: 1024px) {
-    :root[data-nft-skin|="sample"] .page-layout-2columns-left ol.auto-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        column-gap: 1.5rem;
-    }
-}
-
-@media (min-width: 1280px) {
-    :root[data-nft-skin|="sample"] .page-layout-2columns-left ol.auto-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
 }
 
 @media (max-width: 1023.98px) {
@@ -376,18 +358,14 @@
 }
 
 :root[data-nft-skin|="sample"] .construction-benefits .nebula-columns {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem 1.25rem;
+    --_cols: 4;
+    --_gap: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, max(var(--grid-tile-min, 9rem), (100% - (var(--_cols) - 1) * var(--_gap)) / var(--_cols))), 1fr));
+    gap: 1.5rem var(--_gap);
     align-items: stretch;
     border-block-end: 1px solid var(--color-border);
     padding-block: 1.75rem;
     color: var(--color-fg);
-}
-
-@media (min-width: 64rem) {
-    :root[data-nft-skin|="sample"] .construction-benefits .nebula-columns {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
 }
 
 :root[data-nft-skin|="sample"] .construction-benefits .nebula-text {
@@ -1164,13 +1142,8 @@
 
 :root[data-nft-skin|="sample"] .nebula-category-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-@media (min-width: 48rem) {
-    :root[data-nft-skin|="sample"] .nebula-category-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
+    --_cols: 4;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, max(var(--grid-tile-min, 9rem), (100% - (var(--_cols) - 1) * var(--_gap, 1.25rem)) / var(--_cols))), 1fr));
 }
 
 :root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card {
